@@ -1,0 +1,8 @@
+{
+  "name": "SK Eye Hospital",
+  "description": "SK Eye Hospital — Patient-focused ophthalmology institution offering comprehensive eye check-ups, cataract, glaucoma, retina, pediatric, and vision care services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
